@@ -206,14 +206,18 @@ streamlit run streamlit_app.py
 
 # 📷 Screenshots
 
-You can add screenshots of:
-
 - Home Page
+  <img width="1366" height="767" alt="main dashboard" src="https://github.com/user-attachments/assets/155bbe0b-ae81-451d-8aa3-0f94ebc805e4" />
+
 - Chat Interface
+  <img width="945" height="544" alt="normal query" src="https://github.com/user-attachments/assets/0822db6a-e097-44ec-9ed6-42adad87929b" />
+
 - Crisis Detection
-- Breathing Exercise
+  <img width="939" height="546" alt="sucide alert" src="https://github.com/user-attachments/assets/4af399ec-b35b-48fe-8c78-3759d0b9a864" />
+
 - Therapist Search
-- Retrieved Context
+  <img width="195" height="235" alt="maps" src="https://github.com/user-attachments/assets/a9337b1a-cb7e-4ba5-a088-5ff025bcdd27" />
+
 
 ---
 
